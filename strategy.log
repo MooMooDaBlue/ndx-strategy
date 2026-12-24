@@ -1497,3 +1497,33 @@
 2026-12-22 19:36:01,915 [INFO]   Daily summary logged: Value=$165,043.14 | P&L=+1550.43%
 2026-12-22 19:36:01,916 [INFO]   Benchmarks: NDX B&H=+1450.24% | TQQQ B&H=+25281.95%
 2026-12-22 19:36:01,916 [INFO] PORTFOLIO [symmetric_atr]: SQQQ | $165,043.14 | cash $0.00 | P&L +1550.43%
+2026-12-23 19:32:53,675 [INFO] Fetching data for ^NDX...
+2026-12-23 19:32:54,424 [INFO]   ^NDX: 500 bars fetched, latest close: 27865.04
+2026-12-23 19:32:54,425 [INFO] Fetching data for TQQQ...
+2026-12-23 19:32:54,700 [INFO]   TQQQ: 63 bars fetched, latest close: 53.72
+2026-12-23 19:32:54,701 [INFO] Fetching data for SQQQ...
+2026-12-23 19:32:55,003 [INFO]   SQQQ: 63 bars fetched, latest close: 38.64
+2026-12-23 19:32:55,258 [INFO] ============================================================
+2026-12-23 19:32:55,258 [INFO] NDX SMA + RSI Strategy — Daily Run [original_agile] — 2026-12-23 19:32:55 ET
+2026-12-23 19:32:55,258 [INFO] ============================================================
+2026-12-23 19:32:55,258 [INFO] Portfolio loaded: SQQQ | Value: $128,505.56
+2026-12-23 19:32:55,258 [INFO] Current Prices — TQQQ: $53.72 | SQQQ: $38.64
+2026-12-23 19:32:55,263 [INFO] Signal: CASH | RSI: 56.2 | NDX: 27865.0 | SMA50: 27753.8 | SMA250: 27671.7
+2026-12-23 19:32:55,263 [INFO] Reason: Re-entry buffer: NDX 27865.0 above SMA50 (27753.8) but below entry level (28031.3)
+2026-12-23 19:32:55,263 [INFO]   TRADE SIGNAL: SQQQ → CASH
+2026-12-23 19:32:55,263 [INFO]   Sold SQQQ: 3151.9636 @ $38.62 = $121,730.98
+2026-12-23 19:32:55,311 [INFO]   Daily summary logged: Value=$121,730.98 | P&L=+1117.31%
+2026-12-23 19:32:55,311 [INFO]   Benchmarks: NDX B&H=+1469.21% | TQQQ B&H=+26081.22%
+2026-12-23 19:32:55,311 [INFO] PORTFOLIO [original_agile]: CASH | $121,730.98 | cash $121,730.98 | P&L +1117.31%
+2026-12-23 19:32:55,311 [INFO] ============================================================
+2026-12-23 19:32:55,311 [INFO] NDX SMA + RSI Strategy — Daily Run [symmetric_atr] — 2026-12-23 19:32:55 ET
+2026-12-23 19:32:55,311 [INFO] ============================================================
+2026-12-23 19:32:55,311 [INFO] Portfolio loaded: SQQQ | Value: $165,043.14
+2026-12-23 19:32:55,311 [INFO] Current Prices — TQQQ: $53.72 | SQQQ: $38.64
+2026-12-23 19:32:55,316 [INFO] Signal: CASH | RSI: 56.2 | NDX: 27865.0 | SMA50: 27753.8 | SMA250: 27671.7
+2026-12-23 19:32:55,316 [INFO] Reason: Re-entry buffer: NDX 27865.0 above SMA50 (27753.8) but below entry level (28435.0)
+2026-12-23 19:32:55,316 [INFO]   TRADE SIGNAL: SQQQ → CASH
+2026-12-23 19:32:55,317 [INFO]   Sold SQQQ: 4048.1516 @ $38.62 = $156,342.37
+2026-12-23 19:32:55,364 [INFO]   Daily summary logged: Value=$156,342.37 | P&L=+1463.42%
+2026-12-23 19:32:55,364 [INFO]   Benchmarks: NDX B&H=+1469.21% | TQQQ B&H=+26081.22%
+2026-12-23 19:32:55,364 [INFO] PORTFOLIO [symmetric_atr]: CASH | $156,342.37 | cash $156,342.37 | P&L +1463.42%
