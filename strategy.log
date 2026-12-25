@@ -1527,3 +1527,34 @@
 2026-12-23 19:32:55,364 [INFO]   Daily summary logged: Value=$156,342.37 | P&L=+1463.42%
 2026-12-23 19:32:55,364 [INFO]   Benchmarks: NDX B&H=+1469.21% | TQQQ B&H=+26081.22%
 2026-12-23 19:32:55,364 [INFO] PORTFOLIO [symmetric_atr]: CASH | $156,342.37 | cash $156,342.37 | P&L +1463.42%
+2026-12-24 19:26:23,266 [INFO] Fetching data for ^NDX...
+2026-12-24 19:26:23,641 [INFO]   ^NDX: 501 bars fetched, latest close: 28003.51
+2026-12-24 19:26:23,641 [INFO] Fetching data for TQQQ...
+2026-12-24 19:26:23,796 [INFO]   TQQQ: 64 bars fetched, latest close: 54.49
+2026-12-24 19:26:23,797 [INFO] Fetching data for SQQQ...
+2026-12-24 19:26:23,943 [INFO]   SQQQ: 64 bars fetched, latest close: 38.09
+2026-12-24 19:26:24,138 [INFO] ============================================================
+2026-12-24 19:26:24,138 [INFO] NDX SMA + RSI Strategy — Daily Run [original_agile] — 2026-12-24 19:26:24 ET
+2026-12-24 19:26:24,138 [INFO] ============================================================
+2026-12-24 19:26:24,138 [INFO] Portfolio loaded: CASH | Value: $121,730.98
+2026-12-24 19:26:24,138 [INFO] Current Prices — TQQQ: $54.49 | SQQQ: $38.09
+2026-12-24 19:26:24,138 [INFO]   Cash interest accrued: $14.44 (1 days @ 4.33% annual)
+2026-12-24 19:26:24,145 [INFO] Signal: TQQQ_100 | RSI: 56.7 | NDX: 28003.5 | SMA50: 27654.0 | SMA250: 27688.6
+2026-12-24 19:26:24,145 [INFO] Reason: Full bull: NDX 28,003.5 is above SMA50 (27,654.0) and SMA250 (27,688.6); RSI 56.7 is below the 75 overbought trim line
+2026-12-24 19:26:24,145 [INFO]   TRADE SIGNAL: CASH → TQQQ_100
+2026-12-24 19:26:24,145 [INFO]   Bought TQQQ: 2233.1542 @ $54.52 = $121,745.42 (target 100%)
+2026-12-24 19:26:24,216 [INFO]   Daily summary logged: Value=$121,684.57 | P&L=+1116.85%
+2026-12-24 19:26:24,216 [INFO]   Benchmarks: NDX B&H=+1477.01% | TQQQ B&H=+26456.49%
+2026-12-24 19:26:24,216 [INFO] PORTFOLIO [original_agile]: TQQQ_100 | $121,684.57 | cash $0.00 | P&L +1116.85%
+2026-12-24 19:26:24,216 [INFO] ============================================================
+2026-12-24 19:26:24,216 [INFO] NDX SMA + RSI Strategy — Daily Run [symmetric_atr] — 2026-12-24 19:26:24 ET
+2026-12-24 19:26:24,216 [INFO] ============================================================
+2026-12-24 19:26:24,217 [INFO] Portfolio loaded: CASH | Value: $156,342.37
+2026-12-24 19:26:24,217 [INFO] Current Prices — TQQQ: $54.49 | SQQQ: $38.09
+2026-12-24 19:26:24,217 [INFO]   Cash interest accrued: $18.55 (1 days @ 4.33% annual)
+2026-12-24 19:26:24,223 [INFO] Signal: CASH | RSI: 56.7 | NDX: 28003.5 | SMA50: 27654.0 | SMA250: 27688.6
+2026-12-24 19:26:24,223 [INFO] Reason: Re-entry buffer: NDX 28003.5 above SMA50 (27654.0) but below entry level (28298.0)
+2026-12-24 19:26:24,223 [INFO]   No change — already in CASH
+2026-12-24 19:26:24,296 [INFO]   Daily summary logged: Value=$156,360.91 | P&L=+1463.61%
+2026-12-24 19:26:24,296 [INFO]   Benchmarks: NDX B&H=+1477.01% | TQQQ B&H=+26456.49%
+2026-12-24 19:26:24,296 [INFO] PORTFOLIO [symmetric_atr]: CASH | $156,360.91 | cash $156,360.91 | P&L +1463.61%
